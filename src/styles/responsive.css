@@ -1,0 +1,74 @@
+/* GLOBAL RESET */
+* {
+  box-sizing: border-box;
+}
+
+/* CONTAINER GERAL */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 16px;
+}
+
+/* GRID PARA LISTA DE LIVROS */
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+/* CARD DO LIVRO */
+.book-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* TÍTULOS */
+.book-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+/* DESCRIÇÃO */
+.book-card p {
+  font-size: 0.95rem;
+}
+
+/* BOTÕES */
+.book-card button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button.buy {
+  background: #4caf50;
+  color: white;
+}
+
+button.rent {
+  background: #2196f3;
+  color: white;
+}
+
+/* MOBILE ESPECÍFICO */
+@media (max-width: 480px) {
+  .book-card {
+    padding: 12px;
+  }
+
+  .book-card h3 {
+    font-size: 1rem;
+  }
+
+  .book-card p {
+    font-size: 0.9rem;
+  }
+}

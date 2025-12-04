@@ -1,0 +1,114 @@
+/* Barra superior */
+.navbar-header {
+  width: 100%;
+  background: #1e1e2f;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 50;
+}
+
+.navbar-title {
+  margin-left: 12px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Botão hamburguer */
+.hamburger {
+  font-size: 26px;
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100%;
+  background: #2c2c3c;
+  color: white;
+  padding: 20px;
+  transition: 0.3s;
+  z-index: 100;
+}
+
+.sidebar.open {
+  left: 0;
+}
+
+/* Fechar menu */
+.close-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 28px;
+  float: right;
+  cursor: pointer;
+}
+
+/* Links */
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 40px;
+}
+
+.sidebar ul li {
+  margin: 18px 0;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.sidebar ul li a:hover {
+  opacity: 0.7;
+}
+
+/* Overlay (fundo escuro) */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 90;
+}
+
+/* Ajuste do conteúdo pra não ficar atrás da navbar */
+body, .main-content {
+  padding-top: 60px;
+}
+
+.logout-btn {
+  background-color: #e63946;      /* vermelho elegante */
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s ease-in-out;
+  margin-left: 15px;
+}
+
+.logout-btn:hover {
+  background-color: #d62828;      /* mais escuro no hover */
+  transform: scale(1.05);         /* leve zoom */
+}
+
+.logout-btn:active {
+  transform: scale(0.97);         /* clique suave */
+}
